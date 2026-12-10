@@ -1,19 +1,67 @@
 import { Button } from "@/components/ui/button"
+import Container from "@/components/ui/container"
+import { Typography } from "@/components/ui/typography"
+import { ArrowRight } from "lucide-react"
+import Partners from "./_components/partners"
+import ProductAndServices from "./_components/product-and-services"
+import PresidentMessage from "./_components/president-message"
+import OurSuccessCases from "./_components/our-sucess-cases"
+import CTASection from "./_components/cta-section"
+import OurCompetitiveness from "./_components/our-competitiveness"
+import WeAreGlobal from "./_components/we-are-global"
 
 export default function Page() {
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
-        </div>
-        <div className="font-mono text-xs text-muted-foreground">
-          (Press <kbd>d</kbd> to toggle dark mode)
-        </div>
-      </div>
+    <div>
+      {/* header */}
+      <section className="relative bg-[url('/hero-bg.png')] bg-cover bg-center bg-no-repeat">
+        {/* Dark overlay */}
+        <div className="absolute inset-0 bg-black/50" />
+
+        <Container>
+          <section className="relative z-10 max-w-xl py-32">
+            <p className="text-base text-white">Welcome To</p>
+
+            <Typography variant="h1" className="py-5 text-white">
+              UGC Technologies
+              <br />
+              Group of Companies
+            </Typography>
+
+            <p className="text-base text-white/90">
+              Redefining possibilities through technology, powering progress
+              across industries, and building smarter solutions for tomorrow.
+            </p>
+
+            <Button variant="secondary" className="mt-6">
+              Explore Our Products & Services
+              <ArrowRight />
+            </Button>
+          </section>
+        </Container>
+      </section>
+
+      {/* partners */}
+      <Partners />
+
+      {/* Our Products & Services */}
+      <ProductAndServices />
+
+      {/* Message from the President */}
+      <PresidentMessage />
+
+      {/* Our Success Cases */}
+      <OurSuccessCases />
+
+      {/* CTA section */}
+      <CTASection />
+
+      {/* Our competitiveness */}
+      <OurCompetitiveness />
+
+      {/* we are global */}
+
+      <WeAreGlobal />
     </div>
   )
 }
