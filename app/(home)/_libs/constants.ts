@@ -1,3 +1,5 @@
+import { appRoutes } from "@/lib/routes"
+
 export const partnersLogo = [
   { name: "Partner 1", logo: "/partner-1.png" },
   { name: "Partner 2", logo: "/partner-2.png" },
@@ -31,6 +33,7 @@ export const ourSuccessCases = [
     title: "General Motors",
     shortDescription:
       "UGC competitively co-led in 100% transferring of the manufacturing of a General Motors automobile from...",
+    href: appRoutes.AboutUs + "#general-motors",
   },
   {
     id: 2,
@@ -38,6 +41,7 @@ export const ourSuccessCases = [
     title: "Shanghai GM",
     shortDescription:
       "UGC Automotive Technologies Company co-led in developing strategies on transferring...",
+    href: appRoutes.AboutUs + "#shanghai-gm",
   },
   {
     id: 3,
@@ -45,6 +49,7 @@ export const ourSuccessCases = [
     title: "Shanghai GM Wuling",
     shortDescription:
       "UGC Automotive Technologies co-led in transferring technologies to, and localizing of the entire...",
+    href: appRoutes.AboutUs + "#shanghai-gm-wuling",
   },
 ]
 

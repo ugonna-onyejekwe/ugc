@@ -9,6 +9,8 @@ import OurSuccessCases from "./_components/our-sucess-cases"
 import CTASection from "./_components/cta-section"
 import OurCompetitiveness from "./_components/our-competitiveness"
 import WeAreGlobal from "./_components/we-are-global"
+import Link from "next/link"
+import { appRoutes } from "@/lib/routes"
 
 export default function Page() {
   return (
@@ -33,9 +35,11 @@ export default function Page() {
               across industries, and building smarter solutions for tomorrow.
             </p>
 
-            <Button variant="secondary" className="mt-6">
-              Explore Our Products & Services
-              <ArrowRight />
+            <Button variant="secondary" className="mt-6" asChild>
+              <Link href={appRoutes.products}>
+                Explore Our Products & Services
+                <ArrowRight />
+              </Link>
             </Button>
           </section>
         </Container>

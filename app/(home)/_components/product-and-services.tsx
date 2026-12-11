@@ -3,6 +3,7 @@ import { Typography } from "@/components/ui/typography"
 import Image from "next/image"
 import { productAndServices } from "../_libs/constants"
 import Link from "next/link"
+import { appRoutes } from "@/lib/routes"
 
 const ProductAndServices = () => {
   return (
@@ -49,7 +50,7 @@ const ProductAndServices = () => {
           className="text-center font-semibold text-foreground"
         >
           Comprehensive technology solutions.{" "}
-          <Link href={"/"} className="text-secondary underline">
+          <Link href={appRoutes.products} className="text-secondary underline">
             Eplore!
           </Link>
         </Typography>

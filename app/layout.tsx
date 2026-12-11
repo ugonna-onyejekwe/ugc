@@ -5,6 +5,8 @@ import { cn } from "@/lib/utils"
 import Footer from "./_components/footer"
 import Navbar from "./_components/navbar"
 import { ScrollToTop } from "@/components/ui/scroll-to-top"
+import { Toaster } from "@/components/ui/sonner"
+import NextTopLoader from "nextjs-toploader"
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" })
 
@@ -30,6 +32,18 @@ export default function RootLayout({
       )}
     >
       <body>
+        <NextTopLoader
+          color="var(--secondary)"
+          initialPosition={0.08}
+          crawlSpeed={200}
+          height={3}
+          crawl
+          showSpinner={false}
+          easing="ease"
+          speed={200}
+          shadow="0 0 10px var(--secondary), 0 0 5px var(--secondary)"
+        />
+
         <Navbar />
 
         <main className="min-h-dvh">{children}</main>
@@ -37,6 +51,7 @@ export default function RootLayout({
         <ScrollToTop />
 
         <Footer />
+        <Toaster position="top-right" richColors theme="light" />
       </body>
     </html>
   )

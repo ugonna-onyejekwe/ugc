@@ -15,8 +15,8 @@ const variantStyles: Record<TypographyVariantType, string> = {
   h1: "scroll-m-20 text-4xl font-extrabold  lg:text-5xl",
   h2: "scroll-m-20 text-2xl md:text-3xl font-semibold tracking-tight",
   h3: "scroll-m-20 text-lg md:text-xl font-semibold tracking-tight",
-  p: " text-muted-foreground ",
-  li: "text-muted-foreground",
+  p: "text-sm  text-muted-foreground ",
+  li: "text-sm text-muted-foreground",
 }
 
 export function Typography({

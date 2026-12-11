@@ -4,6 +4,7 @@ import { ourSuccessCases } from "../_libs/constants"
 import Container from "@/components/ui/container"
 import { Button } from "@/components/ui/button"
 import { ArrowRight } from "lucide-react"
+import Link from "next/link"
 
 const OurSuccessCases = () => {
   return (
@@ -48,8 +49,10 @@ const OurSuccessCases = () => {
                 {product.shortDescription}
               </Typography>
 
-              <Button variant={"ghost"} className="text-secondary">
-                Read more <ArrowRight />
+              <Button variant={"ghost"} className="text-secondary" asChild>
+                <Link href={product.href}>
+                  Read more <ArrowRight />
+                </Link>
               </Button>
             </div>
           ))}

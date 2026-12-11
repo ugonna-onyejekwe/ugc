@@ -5,10 +5,25 @@ import Container from "@/components/ui/container"
 import { Typography } from "@/components/ui/typography"
 import { ArrowRight, ArrowUp } from "lucide-react"
 import Image from "next/image"
-import React, { useState } from "react"
+import React, { useEffect, useState } from "react"
 
 const GreatAchievements = () => {
-  const [readmore, setReadMore] = useState(false)
+  const [readmore, setReadMore] = useState(true)
+
+  useEffect(() => {
+    const checkHash = () => {
+      setReadMore(window.location.hash !== "")
+    }
+
+    const frame = requestAnimationFrame(checkHash)
+
+    window.addEventListener("hashchange", checkHash)
+
+    return () => {
+      cancelAnimationFrame(frame)
+      window.removeEventListener("hashchange", checkHash)
+    }
+  }, [])
 
   return (
     <div className="py-20">
@@ -22,7 +37,7 @@ const GreatAchievements = () => {
         </Typography>
 
         <section className="mt-10">
-          <div className="flow-root">
+          <div className="flow-root scroll-mt-24" id="general-motors">
             {/* case 1======================================== */}
 
             {/* Image */}
@@ -49,17 +64,20 @@ const GreatAchievements = () => {
               Wisconsin State, USA, to a plant in Flint, Michigan State, USA,
               for 100% manufacturing.  The automobile was hence manufactured in
               Flint, Michigan, in millions of units (M units)
-              <p>
+              <br />
+              <span>
                 -  All the automobile acceptable technologies for its
                 manufacturing were transferred from Janesville, Wisconsin, to
                 Flint, Michigan, & localized in the city.
-              </p>
-              <p>
+              </span>
+              <br />
+              <span>
                 -  All other technologies for the manufacturing process
                 assembling lines tooling, machineries and equipment were
                 designed, developed, built, installed, launched,
                 tried-out/debugged for the vehicle operations in Flint, Michigan
-              </p>
+              </span>
+              <br />
             </Typography>
 
             <Typography variant="p" className="!mt-4 text-justify">
@@ -171,7 +189,10 @@ const GreatAchievements = () => {
 
             <section hidden={!readmore}>
               {/* case 2======================================== */}
-              <section className="mt-20 flow-root">
+              <section
+                className="mt-20 flow-root scroll-mt-24"
+                id="shanghai-gm"
+              >
                 {/* Image */}
                 <div className="relative mb-6 aspect-[5/3] w-full md:float-left md:mr-6 md:mb-4 md:w-[40%]">
                   <Image
@@ -301,7 +322,10 @@ const GreatAchievements = () => {
               {/* case 2 ends======================================== */}
 
               {/* case 3======================================== */}
-              <section className="mt-20 flow-root">
+              <section
+                className="mt-20 flow-root scroll-mt-24"
+                id="shanghai-gm-wuling"
+              >
                 {/* Image */}
                 <div className="relative mb-6 aspect-[5/3] w-full md:float-left md:mr-6 md:mb-4 md:w-[40%]">
                   <Image
@@ -429,7 +453,7 @@ const GreatAchievements = () => {
               {/* case 3 ends======================================== */}
 
               {/* case 4======================================== */}
-              <section className="mt-20 flow-root">
+              <section className="mt-20 flow-root scroll-mt-24" id="ugc-auto">
                 {/* Image */}
                 <div className="relative mb-6 aspect-[5/3] w-full md:float-left md:mr-6 md:mb-4 md:w-[40%]">
                   <Image

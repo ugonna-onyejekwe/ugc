@@ -1,7 +1,9 @@
 import { Button } from "@/components/ui/button"
 import Container from "@/components/ui/container"
 import { Typography } from "@/components/ui/typography"
+import { appRoutes } from "@/lib/routes"
 import { MessageSquareText, Sparkle } from "lucide-react"
+import Link from "next/link"
 
 const CTASection = () => {
   return (
@@ -15,13 +17,17 @@ const CTASection = () => {
         </section>
 
         <section className="flex flex-1 items-center gap-4 md:justify-end">
-          <Button variant={"secondary"}>
-            <MessageSquareText />
-            Let’s Chat
+          <Button variant={"secondary"} asChild>
+            <Link href={appRoutes.contactUs}>
+              <MessageSquareText />
+              Let’s Chat
+            </Link>
           </Button>
-          <Button>
-            <Sparkle fill="#fff" />
-            Chat with AI
+          <Button asChild>
+            <Link href={appRoutes.contactUs}>
+              <Sparkle fill="#fff" />
+              Chat with AI
+            </Link>
           </Button>
         </section>
       </Container>

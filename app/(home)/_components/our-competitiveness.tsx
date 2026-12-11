@@ -4,6 +4,8 @@ import { ourCompetitiveness } from "../_libs/constants"
 import { cn } from "cn"
 import { Button } from "@/components/ui/button"
 import { ArrowRight } from "lucide-react"
+import Link from "next/link"
+import { appRoutes } from "@/lib/routes"
 
 const OurCompetitiveness = () => {
   return (
@@ -48,8 +50,11 @@ const OurCompetitiveness = () => {
         <Button
           variant={"ghost"}
           className="mt-5 flex justify-self-center rounded-none border-b-gray-200 text-secondary"
+          asChild
         >
-          Learn more about us <ArrowRight />
+          <Link href={appRoutes.contactUs}>
+            Learn more about us <ArrowRight />
+          </Link>
         </Button>
       </Container>
     </section>

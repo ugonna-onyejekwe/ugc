@@ -3,6 +3,7 @@ import { FaXTwitter } from "react-icons/fa6"
 import { FaFacebookF } from "react-icons/fa"
 import { FaYoutube } from "react-icons/fa"
 import { FaLinkedin } from "react-icons/fa"
+import { appRoutes } from "@/lib/routes"
 
 export const socialIcons = [
   {
@@ -26,76 +27,76 @@ export const socialIcons = [
 export const quickLinks = [
   {
     label: "About Us",
-    href: "",
+    href: appRoutes.AboutUs,
   },
   {
     label: "Clients & Partners",
-    href: "",
+    href: appRoutes.clients,
   },
   {
     label: "Careers",
-    href: "",
+    href: appRoutes.careers,
   },
   {
     label: "Our Success Cases",
-    href: "",
+    href: appRoutes.AboutUs + "#general-motors",
   },
   {
     label: "Terms of Use",
-    href: "",
+    href: appRoutes.termsOfUse,
   },
   {
     label: "Privacy Statement",
-    href: "",
+    href: appRoutes.privacyStatement,
   },
 ]
 
 export const productAndServiceLinks = [
   {
     label: "Automotive Technology Company",
-    href: "",
+    href: appRoutes.products,
   },
   {
     label: "Tech Management Company",
-    href: "",
+    href: appRoutes.products,
   },
   {
     label: "Power Technology Company",
-    href: "",
+    href: appRoutes.products,
   },
   {
     label: "Mobile Communication Technology",
-    href: "",
+    href: appRoutes.products,
   },
   {
     label: "Information Technology",
-    href: "",
+    href: appRoutes.products,
   },
 ]
 
 export const supportLinks = [
   {
     label: "Request for Proposal",
-    href: "",
+    href: appRoutes.contactUs,
   },
   {
     label: "FAQ",
-    href: "",
+    href: appRoutes.faqs,
   },
   {
     label: "Contact Us",
-    href: "",
+    href: appRoutes.contactUs,
   },
   {
     label: "Let’s Chat",
-    href: "",
+    href: appRoutes.contactUs,
   },
   {
     label: "Chat with AI",
-    href: "",
+    href: appRoutes.contactUs,
   },
-  {
-    label: "Videos",
-    href: "",
-  },
+  // {
+  //   label: "Videos",
+  //   href: appRoutes.AboutUs,
+  // },
 ]
